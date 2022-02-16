@@ -3,14 +3,12 @@ Sheets of plywood, PVC and HDPE were glued together and then processed on FlexiC
 
 ![fab](https://raw.githubusercontent.com/m112521/tiger-cnc/main/imgs/fabrication-1.jpg)
 
-Rougth processing:
-
+Rougth processing video:
 https://user-images.githubusercontent.com/85460283/154268056-8e7743f3-7694-4cfe-826a-8ca3d26a6605.mp4
 
 
 
-Finishing:
-
+Finishing video:
 https://user-images.githubusercontent.com/85460283/154268106-0d286fac-a29e-421e-902d-656f8ab2358e.mp4
 
 
