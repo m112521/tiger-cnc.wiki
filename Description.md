@@ -1,0 +1,1 @@
+This project was developed as an introduction to parametric design using graph-based algorithmic software (Rhinoceros 3d & Grasshopper). The formation of patterns in nature has been studied, and some examples have been digitally recreated and then transferred to the physical world as an object of specific application. 
