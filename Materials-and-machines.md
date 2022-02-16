@@ -14,4 +14,4 @@ For routing FlexiCAM Stealth CNC and different bits were used:
 | Roughing  | flat     | 12       | 60     |
 | Finishing | ball     | 6        | 40     |
 
-https://raw.githubusercontent.com/m112521/tiger-cnc/main/imgs/bits.jpg
+![Bits](https://raw.githubusercontent.com/m112521/tiger-cnc/main/imgs/bits.jpg)
