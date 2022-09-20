@@ -1,7 +1,7 @@
-Title: “Tiger CNC”
+“Tiger CNC”
 
-Course: Computational Design, Spring 2022, FabLab NUST “MISIS”
-Author: Tavitov A.
+Computational Design, Spring 2022, FabLab NUST “MISIS”
+Tavitov A.
 
 Github: https://github.com/m112521/tiger-cnc
 
