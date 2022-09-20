@@ -1,6 +1,8 @@
 “Tiger CNC”
 
-Computational Design, Spring 2022, FabLab NUST “MISIS”
+Computational Design, Spring 2022
+
+FabLab NUST “MISIS”
 
 Tavitov A.
 
